@@ -1,6 +1,6 @@
-# Bonjour, je suis Henri
+# Ingénieur en structure et développeur d'outils de calcul
 
-Je suis ingénieur en structure. Je développe aussi des logiciels, en travaillant en binôme avec l'IA : je conçois, je vérifie les formules et les résultats, l'IA m'aide à écrire le code et les tests. Chaque formule cite sa source et chaque outil est vérifié sur des cas de référence.
+Je développe des logiciels de calcul de structures en travaillant en binôme avec l'IA : je conçois, je vérifie les formules et les résultats, l'IA m'aide à écrire le code et les tests. Chaque formule cite sa source et chaque outil est vérifié sur des cas de référence.
 
 ## Aedificium : des outils de calcul aux Eurocodes
 
