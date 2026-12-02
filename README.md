@@ -1,4 +1,4 @@
-# Ingénieur en structure et développeur d'outils de calcul
+# Ingénieur structure et développeur d'outils de calcul
 
 Je développe des logiciels de calcul de structures en travaillant en binôme avec l'IA : je conçois, je vérifie les formules et les résultats, l'IA m'aide à écrire le code et les tests. Chaque formule cite sa source et chaque outil est vérifié sur des cas de référence.
 
